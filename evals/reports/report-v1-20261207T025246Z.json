@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-12-07T02:52:46.265778+00:00",
+  "model": "claude-haiku-4-5-20251001",
+  "prompt_version": "v1",
+  "total_cases": 17,
+  "passed": 11,
+  "failed": 6,
+  "errored": 0,
+  "pass_rate": 0.647,
+  "total_cost_usd": 0.168388,
+  "avg_input_tokens": 1528.7,
+  "avg_output_tokens": 1675.3,
+  "latency_ms_p50": 11427.14,
+  "latency_ms_p95": 19071.52,
+  "per_check": {
+    "budget_respected": {
+      "pass": 13,
+      "fail": 4
+    },
+    "days_within_trip_length": {
+      "pass": 17,
+      "fail": 0
+    },
+    "all_days_covered": {
+      "pass": 17,
+      "fail": 0
+    },
+    "no_time_overlap_within_day": {
+      "pass": 14,
+      "fail": 3
+    },
+    "destination_matches": {
+      "pass": 17,
+      "fail": 0
+    },
+    "dates_match": {
+      "pass": 17,
+      "fail": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "lisbon-4d-budget",
+      "status": "fail",
+      "failures": [
+        "budget_respected: total 1735.0 exceeds budget 1200.0"
+      ],
+      "attempts": 1,
+      "input_tokens": 1539,
+      "output_tokens": 2038,
+      "cost_usd": 0.011729,
+      "latency_ms": 15500.21
+    },
+    {
+      "id": "nyc-week-generous",
+      "status": "fail",
+      "failures": [
+        "budget_respected: total 5205.0 exceeds budget 5000.0"
+      ],
+      "attempts": 1,
+      "input_tokens": 1539,
+      "output_tokens": 2547,
+      "cost_usd": 0.014274,
+      "latency_ms": 18706.61
+    },
+    {
+      "id": "london-weekend-structured",
+      "status": "fail",
+      "failures": [
+        "budget_respected: total 1135.0 exceeds budget 1100.0"
+      ],
+      "attempts": 1,
+      "input_tokens": 1531,
+      "output_tokens": 1243,
+      "cost_usd": 0.007746,
+      "latency_ms": 9531.23
+    },
+    {
+      "id": "cape-town-5d-budget",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1539,
+      "output_tokens": 1314,
+      "cost_usd": 0.008109,
+      "latency_ms": 9847.1
+    },
+    {
+      "id": "amsterdam-1day-structured",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1535,
+      "output_tokens": 736,
+      "cost_usd": 0.005215,
+      "latency_ms": 5915.03
+    },
+    {
+      "id": "rome-1day-tight-budget",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1535,
+      "output_tokens": 889,
+      "cost_usd": 0.00598,
+      "latency_ms": 6956.8
+    },
+    {
+      "id": "bangkok-long-weekend-tight",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1537,
+      "output_tokens": 1689,
+      "cost_usd": 0.009982,
+      "latency_ms": 14135.49
+    },
+    {
+      "id": "mexico-city-3d-tight",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1540,
+      "output_tokens": 1458,
+      "cost_usd": 0.00883,
+      "latency_ms": 11502.3
+    },
+    {
+      "id": "kyoto-5d-family",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1545,
+      "output_tokens": 2144,
+      "cost_usd": 0.012265,
+      "latency_ms": 16639.59
+    },
+    {
+      "id": "orlando-4d-group",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1539,
+      "output_tokens": 967,
+      "cost_usd": 0.006374,
+      "latency_ms": 7836.45
+    },
+    {
+      "id": "iceland-ring-road-week",
+      "status": "fail",
+      "failures": [
+        "no_time_overlap_within_day: day 4: 'Drive and scenic stops on Ring Road east side' and 'Dettifoss waterfall visit' overlap in time"
+      ],
+      "attempts": 1,
+      "input_tokens": 1538,
+      "output_tokens": 2577,
+      "cost_usd": 0.014423,
+      "latency_ms": 19071.52
+    },
+    {
+      "id": "swiss-alps-week-generous",
+      "status": "fail",
+      "failures": [
+        "budget_respected: total 5660.0 exceeds budget 5500.0",
+        "no_time_overlap_within_day: day 2: 'Jungfraujoch Train & Hiking' and 'Lunch' overlap in time"
+      ],
+      "attempts": 1,
+      "input_tokens": 1535,
+      "output_tokens": 3275,
+      "cost_usd": 0.01791,
+      "latency_ms": 24413.74
+    },
+    {
+      "id": "tokyo-weekend-freeform",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1509,
+      "output_tokens": 1180,
+      "cost_usd": 0.007409,
+      "latency_ms": 9273.58
+    },
+    {
+      "id": "paris-3d-freeform",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1511,
+      "output_tokens": 1320,
+      "cost_usd": 0.008111,
+      "latency_ms": 10163.56
+    },
+    {
+      "id": "barcelona-5d-nobudget",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1503,
+      "output_tokens": 2194,
+      "cost_usd": 0.012473,
+      "latency_ms": 16297.45
+    },
+    {
+      "id": "marrakech-4d-freeform",
+      "status": "fail",
+      "failures": [
+        "no_time_overlap_within_day: day 3: 'Day trip transport to Atlas Mountains' and 'Mountain hiking and Berber village visit' overlap in time"
+      ],
+      "attempts": 1,
+      "input_tokens": 1508,
+      "output_tokens": 1462,
+      "cost_usd": 0.008818,
+      "latency_ms": 11427.14
+    },
+    {
+      "id": "singapore-weekend-freeform",
+      "status": "pass",
+      "failures": [],
+      "attempts": 1,
+      "input_tokens": 1505,
+      "output_tokens": 1447,
+      "cost_usd": 0.00874,
+      "latency_ms": 11101.33
+    }
+  ]
+}

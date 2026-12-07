@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Virtual env / uv
+.venv/
+
+# Secrets and local config
+.env
+
+# OS
+.DS_Store
+
+# Eval reports are generated artifacts; keep the committed v1 baseline, ignore the rest.
+evals/reports/*.json
+!evals/reports/report-v1-20261207T025246Z.json
